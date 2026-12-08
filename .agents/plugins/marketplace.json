@@ -1,0 +1,11 @@
+{
+  "name": "aurora-plugins",
+  "plugins": [
+    {
+      "name": "aurora",
+      "source": { "source": "local", "path": "./plugins/aurora" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

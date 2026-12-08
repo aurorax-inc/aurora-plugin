@@ -1,0 +1,26 @@
+{
+  "name": "aurora",
+  "version": "1.0.0",
+  "description": "Find establishments with available host search, make concierge calls to people or organizations, and search past outreach results.",
+  "author": {
+    "name": "Aurora"
+  },
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "Aurora project API key",
+      "description": "Project key for this Aurora environment",
+      "required": true,
+      "sensitive": true
+    }
+  },
+  "mcpServers": {
+    "aurora": {
+      "type": "http",
+      "url": "https://sdk.aurorax.co/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.api_key}"
+      }
+    }
+  }
+}

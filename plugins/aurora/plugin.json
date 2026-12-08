@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "aurora",
+  "version": "1.0.0",
+  "description": "Find establishments with available host search, make concierge calls to people or organizations, and search past outreach results."
+}

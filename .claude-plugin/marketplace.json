@@ -1,0 +1,8 @@
+{
+  "name": "aurora-plugins",
+  "description": "Find establishments with available host search, make concierge calls to people or organizations, and search past outreach results.",
+  "owner": { "name": "Aurora" },
+  "plugins": [
+    { "name": "aurora", "source": "./plugins/aurora" }
+  ]
+}
