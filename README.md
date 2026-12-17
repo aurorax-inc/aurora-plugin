@@ -3,6 +3,7 @@
 - **Find establishments.** “Find community centers near me with step-free access.” When the host has web or places search, the assistant returns a shortlist with sources and waits for your choice. Aurora’s MCP server has no standalone listings search.
 - **Make concierge calls.** “Call the second center about Saturday access” contacts the selected center. You can also ask for a personal call, such as “Call my neighbor to coordinate the pickup.”
 - **Find earlier results.** “Which centers from yesterday’s calls confirmed Saturday access?” reads existing Aurora results without starting new outreach.
+- **Search rentals.** “Find a 2 bedroom near Dolores Park under $4,000 that allows dogs.” Aurora searches its index of live rental listings in Chicago, Philadelphia, New York City and San Francisco. It checks each wish against the listing text and photos, drops homes that fail one, and returns each home with its listing link. The search places no calls.
 
 ## Requirements
 
@@ -41,4 +42,4 @@ Enter the project key in the sensitive configuration field. Start a new session 
 
 ## Package layout
 
-Both marketplace catalogs reference [plugins/aurora](./plugins/aurora). Its [request-management skill](./plugins/aurora/skills/manage-requests/SKILL.md) is shared by both clients. The [portable MCP configuration](./plugins/aurora/mcp.json) and [Claude Code manifest](./plugins/aurora/.claude-plugin/plugin.json) describe the production connection.
+Both marketplace catalogs reference [plugins/aurora](./plugins/aurora). Its [request-management skill](./plugins/aurora/skills/manage-requests/SKILL.md) and [rental search skill](./plugins/aurora/skills/search-rentals/SKILL.md) are shared by both clients. The [portable MCP configuration](./plugins/aurora/mcp.json) and [Claude Code manifest](./plugins/aurora/.claude-plugin/plugin.json) describe the production connection.

@@ -7,6 +7,8 @@ description: Handles requests to find establishments, shortlist local services u
 
 ## Choose the search workflow
 
+For homes to rent in Chicago, Philadelphia, New York City or San Francisco, follow the [rental search skill](../search-rentals/SKILL.md): `aurora_search_rentals` searches Aurora's own listings index and places no calls.
+
 For “which places from yesterday’s calls had Saturday openings?”, locate the earlier request and read its results. For a named establishment, phone number, or address, use the results search below. For a comparison by availability or price, inspect the request snapshot and compare the reported answers. Both are read-only lookups.
 
 For “find clinics near me,” ask for the search area if it is unknown. Use the host’s available read-only web or places search. Show a numbered shortlist with names, addresses, sources, and requested details where available. Label published hours or prices as such. Finish after presenting the list so the user can refine it, choose a contact, or stop. A shortlist requires no callback number.

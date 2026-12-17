@@ -1,7 +1,7 @@
 {
   "name": "aurora",
-  "version": "1.0.0",
-  "description": "Find establishments with available host search, make concierge calls to people or organizations, and search past outreach results.",
+  "version": "1.1.0",
+  "description": "Find establishments with available host search, make concierge calls to people or organizations, search past outreach results, and search live rental listings in four US cities.",
   "author": {
     "name": "Aurora"
   },
