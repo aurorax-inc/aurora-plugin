@@ -25,6 +25,8 @@ Show a numbered list. For each home give the monthly rent (or “price on reques
 - `yes` with its `evidence`: say whether the listing text states it or the photos show it.
 - `unknown`: the listing does not say; suggest that the user asks the landlord.
 
+Mark a home whose `status` is `unconfirmed`: Aurora could not confirm it recently, and it may still be listed. Suggest opening the listing to check.
+
 Report `understood` when it differs from what the user meant, and any `ignored` wishes. `candidates` counts the homes that pass the filters before the wishes are checked; do not present it as the number of matches.
 
 ## Refine and continue
